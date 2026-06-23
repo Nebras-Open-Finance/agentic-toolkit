@@ -1,0 +1,4 @@
+# Local-only working material — never commit.
+# Contains production database exports with real consent PII (Emirates IDs,
+# names, account numbers). Must NOT reach this public repo.
+supporting/
