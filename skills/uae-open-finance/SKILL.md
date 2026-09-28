@@ -1,20 +1,17 @@
 ---
 name: uae-open-finance
 description: >-
-  Authoritative knowledge for the UAE Open Finance ecosystem (AlTareq), operated by Nebras on
-  the Ozone-powered API Hub. Use for ANY UAE Open Finance question: TPP (Third-Party Provider)
-  integration, LFI (Licensed Financial Institution) implementation via Ozone Connect, the API
-  Hub, consent creation/authorisation/revocation, FAPI/OIDC security (mTLS, DPoP, PAR, tokens,
-  request signing), the trust framework, registration, sandbox vs production, the OpenAPI specs
-  (data sharing/AIS, payments/service initiation, confirmation of payee, products & leads, ATMs,
-  webhooks), Postman collections, versioning and errata, or the request/consent lifecycle. Also
-  use for the live production participant directory — which LFIs/banks are live, which API services
-  and versions each exposes, account-type segments (retail/corporate/SME), and supported payment
-  types. Trigger whenever the user mentions "Open Finance", "Nebras", "AlTareq", "API Hub", "Ozone
-  Connect", "TPP", "LFI", consent flows in a UAE banking context, asks "what/which services or
-  banks are live / in production / available to connect to", or asks how to build/test/certify
-  against these APIs — even if they don't name the skill. Prefer this over generic open-banking
-  knowledge, because the UAE model differs from UK/EU in important ways.
+  Authoritative knowledge for UAE Open Finance (AlTareq), operated by Nebras on the
+  Ozone-powered API Hub. Use for ANY UAE Open Finance question: TPP integration, LFI
+  implementation via Ozone Connect, consent lifecycle (create/authorise/revoke), FAPI/OIDC
+  security (mTLS, DPoP, PAR, tokens, request signing), trust framework, registration, sandbox vs
+  production, OpenAPI specs (data sharing, payments, confirmation of payee, products & leads,
+  ATMs, webhooks), Postman collections, versioning and errata. Also covers the live production
+  directory: which LFIs/banks are live, their API services and versions, account segments
+  (retail/corporate/SME) and payment types. Trigger on "Open Finance", "Nebras", "AlTareq",
+  "API Hub", "Ozone Connect", "TPP", "LFI", UAE banking consent flows, which banks/services are
+  live, or how to build/test/certify against these APIs, even if the skill isn't named. Prefer
+  over generic open-banking knowledge: the UAE model differs from UK/EU in important ways.
 ---
 
 # UAE Open Finance (AlTareq)
